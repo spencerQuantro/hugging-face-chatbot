@@ -1,0 +1,24 @@
+[project]
+name = "llm-foundations"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "torch>=2.15.0",
+    "transformers>=5.24.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["llm_lab"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
